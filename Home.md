@@ -4,6 +4,10 @@ Welcome to the XAFBootstrap wiki!
 
 [[Tag Editor|XafBootstrapTagEditor]]
 
+# Custom Attributes
+
+[[Placeholder|PlaceholderAttribute]]
+
 # Functionality
 
 [[Theming|Theming]]
